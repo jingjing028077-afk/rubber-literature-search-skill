@@ -1,0 +1,11 @@
+.venv/
+.env
+__pycache__/
+.pytest_cache/
+*.py[cod]
+
+# 可重复生成的运行状态、原始 API 响应和检索结果可能包含受许可约束的元数据。
+literature/raw_api/
+literature/state/
+literature/candidate_papers.csv
+reports/search_report.md

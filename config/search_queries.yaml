@@ -1,0 +1,22 @@
+# 橡胶材料文献自动检索 V1.0 配置。
+# 将 year_from / year_to 设为 null 可取消对应年份边界。
+search:
+  year_from: 2015
+  year_to: null
+  max_results_per_query: 20
+  max_unique_candidates: 100
+  request_timeout_seconds: 30
+  max_retries: 3
+  openalex_delay_seconds: 0.20
+  crossref_delay_seconds: 0.34
+  queries:
+    - natural rubber formulation mechanical properties
+    - styrene butadiene rubber compounds vulcanization
+    - NR SBR blends mechanical properties
+    - natural rubber butadiene rubber blends
+    - rubber compounds carbon black silica reinforcement
+    - rubber formulation curing characteristics
+    - rubber foam formulation physical properties
+    - rubber compounds abrasion rebound resilience
+    - rubber compounding design of experiments
+    - rubber formulation machine learning

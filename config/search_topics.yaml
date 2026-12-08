@@ -1,0 +1,28 @@
+# 检索词可调整；max_results 限制离线回放使用的每组记录数量。
+topics:
+  basic_formulation:
+    kind: experimental
+    max_results: 20
+    queries:
+      - natural rubber formulation mechanical properties
+      - styrene butadiene rubber compounds vulcanization
+      - NR SBR blends mechanical properties
+      - natural rubber butadiene rubber blends
+      - rubber formulation curing characteristics
+  fillers_and_properties:
+    kind: experimental
+    max_results: 20
+    queries:
+      - rubber compounds carbon black silica reinforcement
+      - rubber compounds abrasion rebound resilience
+      - rubber compounding design of experiments
+  foam_and_footwear:
+    kind: experimental
+    max_results: 20
+    queries:
+      - rubber foam formulation physical properties
+  materials_informatics:
+    kind: methods_reference
+    max_results: 20
+    queries:
+      - rubber formulation machine learning
